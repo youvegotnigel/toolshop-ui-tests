@@ -14,7 +14,7 @@
     "@faker-js/faker": "10.6.0",
     "@playwright/cli": "0.1.25",
     "@playwright/test": "1.65.1",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@typescript-eslint/rule-tester": "8.73.0",
     "@typescript-eslint/utils": "8.73.0",
     "allure": "3.33.0",
