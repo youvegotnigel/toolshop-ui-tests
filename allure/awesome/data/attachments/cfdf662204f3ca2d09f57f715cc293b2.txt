@@ -1,0 +1,1 @@
+␞runlog␞{"t":1796464030683,"l":"error","w":"1","s":"ApiRecorder","m":"FAILED catalog/search.spec.ts > catalog.search: A shopper finds a product by name > a shopper searches for a product, opens it and sees its name, price and brand: 32 API call(s) attached"}

@@ -1,0 +1,2 @@
+␞runlog␞{"t":1796464020724,"l":"info","w":"3","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}
+␞runlog␞{"t":1796464053107,"l":"error","w":"3","s":"ApiRecorder","m":"FAILED checkout/checkout.spec.ts > checkout.card: A signed-in customer places an order > a customer checks out end to end and the order is recorded: 31 API call(s) attached"}

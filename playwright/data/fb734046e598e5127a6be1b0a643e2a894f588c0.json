@@ -1,0 +1,239 @@
+[
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/images",
+    "status": 200,
+    "ms": 375,
+    "responseBody": "[{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3A\",\"by_name\":\"Helinton Fantin\",\"by_url\":\"https://unsplash.com/@fantin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/W8BNwvOvW4M\",\"file_name\":\"pliers01.avif\",\"title\":\"Combination pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3B\",\"by_name\":\"Everyday basics\",\"by_url\":\"https://unsplash.com/@zanardi\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/I8eTuMmxIfo\",\"file_name\":\"pliers02.avif\",\"title\":\"Pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3C\",\"by_name\":\"Michael Dziedzic\",\"by_url\":\"https://unsplash.com/@lazycreekimages\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/pM9pkc9J918\",\"file_name\":\"pliers03.avif\",\"title\":\"Bolt cutters\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3D\",\"by_name\":\"Brett Jordan\",\"by_url\":\"https://unsplash.com/@brett_jordan\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/GamuDTVm02g\",\"file_name\":\"pliers04.avif\",\"title\":\"Long nose pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3E\",\"by_name\":\"Yasin Hasan\",\"by_url\":\"https://unsplash.com/@yasin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/dwlxTSpfKXg\",\"file_name\":\"pliers05.avif\",\"title\":\"Slip joint pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3F\",\"by_name\":\"iMattSmart\",\"by_url\":\"https://unsplash.com/@imattsmart\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/jaLaLQdkBOE\",\"file_name\":\"hammer01.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3G\",\"by_name\":\"Jozsef Hocza\",\"by_url\":\"https://unsplash.com/@hocza\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/D3nouOYbALc\",\"file_name\":\"hammer02.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3H\",\"by_name\":\"Andrew George\",\"by_url\":\"https://unsplash.com/@andrewjoegeorge\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/YU2mCvXR0wA\",\"file_name\":\"hammer03.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3J\",\"by_name\":\"ANIRUDH\",\"by_url\":\"https://unsplash.com/@lanirudhreddy\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/3esjG-nlgyk\",\"file_name\":\"hammer04.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3K\",\"by_name\":\"Fausto Marqués\",\"by_url\":\"https://unsplash.com/@faustomarques\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/A9dq-L3zzHA\",\"file_name\":\"hammer05.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3M\",\"by_name\":\"Jonny Gios\",\"by_url\":\"https://unsplash.com/@supergios\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/ARaYGFeuwpU\",\"file_name\":\"hammer06.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3N\",\"by_name\":\"Wesley Tingey\",\"by_url\":\"https://unsplash.com/@wesleyphotography\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/9z9fxr_7Z-k\",\"file_name\":\"hammer07.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3P\",\"by_name\":\"Jonathan Cooper\",\"by_url\":\"https://unsplash.com/@theshuttervision\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/fTpzd-PjyDQ\",\"file_name\":\"saw01.avif\",\"title\":\"Wood Saw\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3Q\",\"by_name\":\"Recha Oktaviani\",\"by_url\":\"https://unsplash.com/@rechaoktaviani\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/t__61ap00Mc\",\"file_name\":\"wrench01.avif\",\"title\":\"Adjustable wrench\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3R\",\"by_name\":\"Tekton\",\"by_url\":\"https://unsplash.com/@tekton_tools\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/9z7t48S5C_g\",\"file_name\":\"wrench02.avif\",\"title\":\"Wrench\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3S\",\"by_name\":\"Akshat Swaminath\",\"by_url\":\"https://unsplash.com/@akshat_swaminath\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/hg34mNWFRaI\",\"file_name\":\"wrench03.avif\",\"title\":\"Open-end spanners (Set)\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3T\",\"by_name\":\"Tekton\",\"by_url\":\"https://unsplash.com/@tekton_tools\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/jlY6nV_STIw\",\"file_name\":\"screwdriver0"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/brands",
+    "status": 201,
+    "ms": 391,
+    "request": {
+      "name": "qa-rmxa89rhq Davis - Sawayn",
+      "slug": "qa-rmxa89rhq-qklv21yo"
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89rhq Davis - Sawayn\",\"slug\":\"qa-rmxa89rhq-qklv21yo\",\"id\":\"01m92sj28drf2me4n6mchb5ecm\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/categories",
+    "status": 201,
+    "ms": 369,
+    "request": {
+      "name": "qa-rmxa89rhq Computers",
+      "slug": "qa-rmxa89rhq-phusnxjc",
+      "parent_id": null
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89rhq Computers\",\"slug\":\"qa-rmxa89rhq-phusnxjc\",\"parent_id\":null,\"id\":\"01m92sj2ky2vfmdvwry6ac4x79\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/products",
+    "status": 201,
+    "ms": 367,
+    "request": {
+      "name": "qa-rmxa89rhq qanuevofxztg Handmade Aluminum Pizza",
+      "description": "Created by automated UI tests (qa-rmxa89rhq). Tasty Shirt designed with Granite for musty performance",
+      "price": 69.59,
+      "stock": 50,
+      "is_location_offer": false,
+      "is_rental": false,
+      "brand_id": "01m92sj28drf2me4n6mchb5ecm",
+      "category_id": "01m92sj2ky2vfmdvwry6ac4x79",
+      "product_image_id": "01M92PXGYQ40DTH97DCVN0XE3A"
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89rhq qanuevofxztg Handmade Aluminum Pizza\",\"description\":\"Created by automated UI tests (qa-rmxa89rhq). Tasty Shirt designed with Granite for musty performance\",\"price\":69.59,\"is_location_offer\":false,\"is_rental\":false,\"id\":\"01m92sj2z82m8mmsz5r4nr2p6g\",\"in_stock\":true,\"is_eco_friendly\":false,\"product_image\":{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3A\",\"by_name\":\"Helinton Fantin\",\"by_url\":\"https://unsplash.com/@fantin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/W8BNwvOvW4M\",\"file_name\":\"pliers01.avif\",\"title\":\"Combination pliers\"},\"category\":{\"id\":\"01m92sj2ky2vfmdvwry6ac4x79\",\"name\":\"qa-rmxa89rhq Computers\",\"slug\":\"qa-rmxa89rhq-phusnxjc\",\"parent_id\":null},\"brand\":{\"id\":\"01m92sj28drf2me4n6mchb5ecm\",\"name\":\"qa-rmxa89rhq Davis - Sawayn\",\"slug\":\"qa-rmxa89rhq-qklv21yo\"}}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 365,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 382,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 358,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 415,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 359,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 338,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 371,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 363,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 374,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 392,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 341,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 368,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 337,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 367,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 355,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 366,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 423,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 350,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 369,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 353,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 371,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 363,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 364,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/products/search?q=qanuevofxztg",
+    "status": 200,
+    "ms": 365,
+    "responseBody": "{\"current_page\":1,\"data\":[],\"from\":null,\"last_page\":1,\"per_page\":9,\"to\":null,\"total\":0}"
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/products/01m92sj2z82m8mmsz5r4nr2p6g",
+    "status": 204,
+    "ms": 360,
+    "responseBody": ""
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/categories/01m92sj2ky2vfmdvwry6ac4x79",
+    "status": 204,
+    "ms": 375,
+    "responseBody": ""
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/brands/01m92sj28drf2me4n6mchb5ecm",
+    "status": 204,
+    "ms": 357,
+    "responseBody": ""
+  }
+]

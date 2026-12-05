@@ -1,0 +1,7 @@
+␞runlog␞{"t":1796464067763,"l":"info","w":"6","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}
+␞runlog␞{"t":1796464096586,"l":"info","w":"6","s":"AuthFixtures","m":"Registered worker customer 01m92snd7k88qj9b2qjy5q0178"}
+␞runlog␞{"t":1796464118431,"l":"info","w":"6","s":"AuthSession","m":"Logged in as customer (token valid 300s)"}
+␞runlog␞{"t":1796464125913,"l":"info","w":"6","s":"DataFixtures","m":"cleanup kept delete customer 01m92snq4vndyakeesp5yn2kdq: referenced by an order (HTTP 409)"}
+␞runlog␞{"t":1796464128594,"l":"info","w":"6","s":"DataFixtures","m":"cleanup kept delete product 01m92sn7hsph2hn94p7rskt0tw: referenced by an order (HTTP 409)"}
+␞runlog␞{"t":1796464129052,"l":"info","w":"6","s":"DataFixtures","m":"cleanup kept delete category 01m92sn5kjysa925zb271mzgwg: referenced by an order (HTTP 409)"}
+␞runlog␞{"t":1796464129516,"l":"info","w":"6","s":"DataFixtures","m":"cleanup kept delete brand 01m92smsf0va99dax1s4k5epr8: referenced by an order (HTTP 409)"}

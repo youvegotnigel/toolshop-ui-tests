@@ -1,0 +1,1 @@
+␞runlog␞{"t":1796464030752,"l":"error","w":"2","s":"ApiRecorder","m":"FAILED cart/cart.spec.ts > cart.update: A signed-in customer changes the quantity in the cart > the line total and the cart badge follow the quantity: 32 API call(s) attached"}

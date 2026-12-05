@@ -1,0 +1,2 @@
+␞runlog␞{"t":1796463996086,"l":"info","w":"1","s":"AuthFixtures","m":"Registered worker customer 01m92sjb3pn3chf4qmbv7sbjgr"}
+␞runlog␞{"t":1796463996563,"l":"info","w":"1","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}

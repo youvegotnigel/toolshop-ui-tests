@@ -1,0 +1,89 @@
+[
+  {
+    "method": "GET",
+    "url": "https://api.practicesoftwaretesting.com/images",
+    "status": 200,
+    "ms": 1464,
+    "responseBody": "[{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3A\",\"by_name\":\"Helinton Fantin\",\"by_url\":\"https://unsplash.com/@fantin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/W8BNwvOvW4M\",\"file_name\":\"pliers01.avif\",\"title\":\"Combination pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3B\",\"by_name\":\"Everyday basics\",\"by_url\":\"https://unsplash.com/@zanardi\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/I8eTuMmxIfo\",\"file_name\":\"pliers02.avif\",\"title\":\"Pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3C\",\"by_name\":\"Michael Dziedzic\",\"by_url\":\"https://unsplash.com/@lazycreekimages\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/pM9pkc9J918\",\"file_name\":\"pliers03.avif\",\"title\":\"Bolt cutters\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3D\",\"by_name\":\"Brett Jordan\",\"by_url\":\"https://unsplash.com/@brett_jordan\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/GamuDTVm02g\",\"file_name\":\"pliers04.avif\",\"title\":\"Long nose pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3E\",\"by_name\":\"Yasin Hasan\",\"by_url\":\"https://unsplash.com/@yasin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/dwlxTSpfKXg\",\"file_name\":\"pliers05.avif\",\"title\":\"Slip joint pliers\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3F\",\"by_name\":\"iMattSmart\",\"by_url\":\"https://unsplash.com/@imattsmart\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/jaLaLQdkBOE\",\"file_name\":\"hammer01.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3G\",\"by_name\":\"Jozsef Hocza\",\"by_url\":\"https://unsplash.com/@hocza\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/D3nouOYbALc\",\"file_name\":\"hammer02.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3H\",\"by_name\":\"Andrew George\",\"by_url\":\"https://unsplash.com/@andrewjoegeorge\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/YU2mCvXR0wA\",\"file_name\":\"hammer03.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3J\",\"by_name\":\"ANIRUDH\",\"by_url\":\"https://unsplash.com/@lanirudhreddy\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/3esjG-nlgyk\",\"file_name\":\"hammer04.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3K\",\"by_name\":\"Fausto Marqués\",\"by_url\":\"https://unsplash.com/@faustomarques\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/A9dq-L3zzHA\",\"file_name\":\"hammer05.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3M\",\"by_name\":\"Jonny Gios\",\"by_url\":\"https://unsplash.com/@supergios\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/ARaYGFeuwpU\",\"file_name\":\"hammer06.avif\",\"title\":\"Claw Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3N\",\"by_name\":\"Wesley Tingey\",\"by_url\":\"https://unsplash.com/@wesleyphotography\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/9z9fxr_7Z-k\",\"file_name\":\"hammer07.avif\",\"title\":\"Hammer\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3P\",\"by_name\":\"Jonathan Cooper\",\"by_url\":\"https://unsplash.com/@theshuttervision\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/fTpzd-PjyDQ\",\"file_name\":\"saw01.avif\",\"title\":\"Wood Saw\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3Q\",\"by_name\":\"Recha Oktaviani\",\"by_url\":\"https://unsplash.com/@rechaoktaviani\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/t__61ap00Mc\",\"file_name\":\"wrench01.avif\",\"title\":\"Adjustable wrench\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3R\",\"by_name\":\"Tekton\",\"by_url\":\"https://unsplash.com/@tekton_tools\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/9z7t48S5C_g\",\"file_name\":\"wrench02.avif\",\"title\":\"Wrench\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3S\",\"by_name\":\"Akshat Swaminath\",\"by_url\":\"https://unsplash.com/@akshat_swaminath\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/hg34mNWFRaI\",\"file_name\":\"wrench03.avif\",\"title\":\"Open-end spanners (Set)\"},{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3T\",\"by_name\":\"Tekton\",\"by_url\":\"https://unsplash.com/@tekton_tools\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/jlY6nV_STIw\",\"file_name\":\"screwdriver0"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/brands",
+    "status": 201,
+    "ms": 370,
+    "request": {
+      "name": "qa-rmxa89vvd Beatty, Collins and Dooley",
+      "slug": "qa-rmxa89vvd-octnns7v"
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89vvd Beatty, Collins and Dooley\",\"slug\":\"qa-rmxa89vvd-octnns7v\",\"id\":\"01m92smv539yajs2aw0zcwk4v8\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/categories",
+    "status": 201,
+    "ms": 399,
+    "request": {
+      "name": "qa-rmxa89vvd Tools",
+      "slug": "qa-rmxa89vvd-ggcmobou",
+      "parent_id": null
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89vvd Tools\",\"slug\":\"qa-rmxa89vvd-ggcmobou\",\"parent_id\":null,\"id\":\"01m92smvheq5nnxzthvfw003c5\"}"
+  },
+  {
+    "method": "POST",
+    "url": "https://api.practicesoftwaretesting.com/products",
+    "status": 201,
+    "ms": 5860,
+    "request": {
+      "name": "qa-rmxa89vvd qafjsihwcgjr Handcrafted Concrete Gloves",
+      "description": "Created by automated UI tests (qa-rmxa89vvd). Discover the gifted new Keyboard with an exciting mix of Silk ingredients",
+      "price": 97.05,
+      "stock": 50,
+      "is_location_offer": false,
+      "is_rental": false,
+      "brand_id": "01m92smv539yajs2aw0zcwk4v8",
+      "category_id": "01m92smvheq5nnxzthvfw003c5",
+      "product_image_id": "01M92PXGYQ40DTH97DCVN0XE3A"
+    },
+    "responseBody": "{\"name\":\"qa-rmxa89vvd qafjsihwcgjr Handcrafted Concrete Gloves\",\"description\":\"Created by automated UI tests (qa-rmxa89vvd). Discover the gifted new Keyboard with an exciting mix of Silk ingredients\",\"price\":97.05,\"is_location_offer\":false,\"is_rental\":false,\"id\":\"01m92sn18ccd7amkzmsh1460z7\",\"in_stock\":true,\"is_eco_friendly\":false,\"product_image\":{\"id\":\"01M92PXGYQ40DTH97DCVN0XE3A\",\"by_name\":\"Helinton Fantin\",\"by_url\":\"https://unsplash.com/@fantin\",\"source_name\":\"Unsplash\",\"source_url\":\"https://unsplash.com/photos/W8BNwvOvW4M\",\"file_name\":\"pliers01.avif\",\"title\":\"Combination pliers\"},\"category\":{\"id\":\"01m92smvheq5nnxzthvfw003c5\",\"name\":\"qa-rmxa89vvd Tools\",\"slug\":\"qa-rmxa89vvd-ggcmobou\",\"parent_id\":null},\"brand\":{\"id\":\"01m92smv539yajs2aw0zcwk4v8\",\"name\":\"qa-rmxa89vvd Beatty, Collins and Dooley\",\"slug\":\"qa-rmxa89vvd-octnns7v\"}}"
+  },
+  {
+    "method": "POST",
+    "url": "/products",
+    "status": "ERROR",
+    "ms": 15005,
+    "request": {
+      "name": "qa-rmxa89vvd qafjsihwcgjr Ergonomic Silk Pizza",
+      "description": "Created by automated UI tests (qa-rmxa89vvd). Price Inc's most advanced Tuna technology increases unwritten capabilities",
+      "price": 62.25,
+      "stock": 50,
+      "is_location_offer": false,
+      "is_rental": false,
+      "brand_id": "01m92smv539yajs2aw0zcwk4v8",
+      "category_id": "01m92smvheq5nnxzthvfw003c5",
+      "product_image_id": "01M92PXGYQ40DTH97DCVN0XE3A"
+    },
+    "error": "TimeoutError: apiRequestContext.original: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - → POST https://api.practicesoftwaretesting.com/products\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - X-Correlation-Id: cf6b546f-59b3-4279-9888-5325a972ee22\u001b[22m\n\u001b[2m    - content-type: application/json\u001b[22m\n\u001b[2m    - content-length: 394\u001b[22m\n"
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/products/01m92sn18ccd7amkzmsh1460z7",
+    "status": 204,
+    "ms": 5038,
+    "responseBody": ""
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/categories/01m92smvheq5nnxzthvfw003c5",
+    "status": 204,
+    "ms": 6074,
+    "responseBody": ""
+  },
+  {
+    "method": "DELETE",
+    "url": "https://api.practicesoftwaretesting.com/brands/01m92smv539yajs2aw0zcwk4v8",
+    "status": 204,
+    "ms": 11142,
+    "responseBody": ""
+  }
+]

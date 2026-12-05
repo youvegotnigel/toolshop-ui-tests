@@ -1,0 +1,2 @@
+␞runlog␞{"t":1796464076133,"l":"info","w":"5","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}
+␞runlog␞{"t":1796464121612,"l":"error","w":"5","s":"ApiRecorder","m":"FAILED catalog/sort.spec.ts > catalog.sort: A shopper orders the catalogue by price > a shopper sorts the results by price, low to high and then high to low: 8 API call(s) attached"}

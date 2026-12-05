@@ -1,0 +1,2 @@
+␞runlog␞{"t":1796464039068,"l":"info","w":"4","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}
+␞runlog␞{"t":1796464072721,"l":"error","w":"4","s":"ApiRecorder","m":"FAILED catalog/search.spec.ts > catalog.search: A shopper finds a product by name > a shopper searches for a product, opens it and sees its name, price and brand: 31 API call(s) attached"}
