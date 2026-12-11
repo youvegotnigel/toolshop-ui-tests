@@ -1,0 +1,5 @@
+␞runlog␞{"t":1797008922260,"l":"info","w":"3","s":"AuthSession","m":"Logged in as admin (token valid 300s)"}
+␞runlog␞{"t":1797008924419,"l":"info","w":"3","s":"TestDataSweep","m":"Sweep removed 0 leftover products, kept 2 referenced by orders (HTTP 409)"}
+␞runlog␞{"t":1797008925292,"l":"info","w":"3","s":"TestDataSweep","m":"Sweep removed 0 leftover categories, kept 2 referenced by orders (HTTP 409)"}
+␞runlog␞{"t":1797008926470,"l":"info","w":"3","s":"TestDataSweep","m":"Sweep removed 0 leftover brands, kept 2 referenced by orders (HTTP 409)"}
+␞runlog␞{"t":1797008927275,"l":"info","w":"3","s":"TestDataSweep","m":"Sweep removed 0 leftover customers, kept 1 referenced by orders (HTTP 409)"}
