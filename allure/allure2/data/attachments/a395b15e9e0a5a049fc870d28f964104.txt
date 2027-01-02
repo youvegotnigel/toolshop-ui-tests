@@ -1,0 +1,3 @@
+␞runlog␞{"t":1798878608341,"l":"info","w":"1","s":"DataFixtures","m":"cleanup kept delete product 01mbara5qndmgp43mef30h5kv2: referenced by an order (HTTP 409)"}
+␞runlog␞{"t":1798878608652,"l":"info","w":"1","s":"DataFixtures","m":"cleanup kept delete category 01mbara5dm2keq31c06ef20qrk: referenced by an order (HTTP 409)"}
+␞runlog␞{"t":1798878608965,"l":"info","w":"1","s":"DataFixtures","m":"cleanup kept delete brand 01mbara53zg6xrf43n1ty5ez52: referenced by an order (HTTP 409)"}
